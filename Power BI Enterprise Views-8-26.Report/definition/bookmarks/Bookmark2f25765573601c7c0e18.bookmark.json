@@ -1,0 +1,947 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "All Reports",
+  "name": "Bookmark2f25765573601c7c0e18",
+  "options": {
+    "targetVisualNames": [
+      "768ade0091098ab2ab78"
+    ]
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "ReportSection368db99ab64830b8b817",
+    "sections": {
+      "ReportSection368db99ab64830b8b817": {
+        "filters": {
+          "byName": {
+            "Filter83dd78f0da022d348299": {
+              "name": "Filter83dd78f0da022d348299",
+              "type": "Advanced",
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "p",
+                    "Entity": "PowerBIEnterpriseViews",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "And": {
+                        "Left": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "p"
+                                      }
+                                    },
+                                    "Property": "ReportName"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "'Report Usage Metrics Report'"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "Right": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "p"
+                                      }
+                                    },
+                                    "Property": "ReportName"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "'Usage Metrics Report'"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "ReportName"
+                }
+              },
+              "howCreated": 1
+            }
+          },
+          "byExpr": [
+            {
+              "name": "Filterf28a3f805d5359384020",
+              "type": "Categorical",
+              "expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "WorkspaceName"
+                }
+              },
+              "howCreated": 1
+            },
+            {
+              "name": "Filterd1b7d688c474554e9321",
+              "type": "Categorical",
+              "expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "TDAReportIndicator"
+                }
+              },
+              "howCreated": 1
+            }
+          ]
+        },
+        "visualContainers": {
+          "b430623908d4748c112d": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "b4b41c31d364f5a7b4c5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "WorkspaceName"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "WorkspaceName"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "4cb782a20d6040080162": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e7d5e97b8db9464a1182",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "CapacityName"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2291887fe57e98e9572e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "ReportName"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "67f588343b51f1dd36a2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "WorkspaceName"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "d01494263697f2adc1d4",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "modifiedDateTime"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "214ac41f11e3ba02a410",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "createdDateTime"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "78b6ca94d62518d60888",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Description"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7217cfdea209ab1d3f2c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "TotalViews"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3ee88d64a7ea62b5dfd2",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Measure_Views_Last7Days"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f1891ea954e6630fcab0",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Measure_Views_Last28Days"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5452b9b507e2e5abcb7a",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Measure_Views_Last56Days"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b7f924f888cfe18a2625",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Measure_UniqueViewers_Last7Days"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f27902c0577f08c42a8b",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Measure_UniqueViewers_Last28Days"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Measure_Views_Last7Days"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "c95d84d78c24e3e7cbd7": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "eca94172bb9f1a12897f",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "PowerBIEnterpriseViews"
+                            }
+                          },
+                          "Property": "ReportId"
+                        }
+                      },
+                      "Function": 2
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "PowerBIEnterpriseViews"
+                            }
+                          },
+                          "Property": "ReportId"
+                        }
+                      },
+                      "Function": 2
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "a06b272776b58131e97a": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "4bffb89ed620f45c5c1d",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "reports with no views recently"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "reports with no views recently"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "2f4079bedb24d073b6ae": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "80bfa632ab91a59625b3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Description"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Description"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "a34f05d2b2b8a9865e93": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "a16c19bc0e463c0d33e8",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "CreationTime"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7518b8f2f8cd680f99ea",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "UPN"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "03d1f61b2eb59d3e6623",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Viewer - BU"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "afa87ed61f44a4787865",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Viewer - BU Desc"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5e727210fdefb708b3b3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Viewer - Division"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "cbf917e1b2b378f68c6d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Viewer - OU"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "1d76a3aa64b1585a6d30",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "Viewer - OU Desc"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4c57fc29912ed6e35d4f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "FullName"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9af9c263b5b08272dd85",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "ReportName"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "CreationTime"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "2c90d3bb92357dbaeda0": {
+            "singleVisual": {
+              "visualType": "basicShape",
+              "objects": {}
+            }
+          },
+          "9ea12f983dbdf2f2dd05": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "5d88413a7935f72b0e92": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "916085ecc7fd1b4fd0c6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "5f1597f44f8a608a1b47",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "RefreshTime"
+                            }
+                          },
+                          "Property": "Power BI Refresh Time"
+                        }
+                      },
+                      "Function": 3
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "RefreshTime"
+                            }
+                          },
+                          "Property": "Power BI Refresh Time"
+                        }
+                      },
+                      "Function": 3
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "c0a3f641c6c347ed8c90": {
+            "singleVisual": {
+              "visualType": "bookmarkNavigator",
+              "objects": {}
+            }
+          },
+          "768ade0091098ab2ab78": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "0dfaee85e1c4fa94b4ad",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "PowerBIEnterpriseViews"
+                            }
+                          },
+                          "Property": "Id"
+                        }
+                      },
+                      "Function": 5
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "db194fd83e1b9a9b1ed6",
+                  "type": "Advanced",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "PowerBIEnterpriseViews"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "CreationTime"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "d310fd0adf84348aa0c4",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "PowerBIEnterpriseViews"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "CreationTime"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Month"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "65bcde54e009a95aaed2",
+                  "type": "Advanced",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "PowerBIEnterpriseViews"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "CreationTime"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Day"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "lineChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "PowerBIEnterpriseViews"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "CreationTime"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  },
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "PropertyVariationSource": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Entity": "PowerBIEnterpriseViews"
+                                }
+                              },
+                              "Name": "Variation",
+                              "Property": "CreationTime"
+                            }
+                          },
+                          "Hierarchy": "Date Hierarchy"
+                        }
+                      },
+                      "Level": "Month"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

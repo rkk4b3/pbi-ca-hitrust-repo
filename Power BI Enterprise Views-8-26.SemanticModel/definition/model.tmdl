@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["PowerBIEnterpriseViews","RefreshTime"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DateTableTemplate_c4895077-8a69-4f82-8b40-6375dd7363ed
+ref table PowerBIEnterpriseViews
+ref table LocalDateTable_d03abed4-a6dc-47c7-b4b6-c67b21e9469b
+ref table LocalDateTable_9187b9ab-5d4f-451e-90c6-35359244fc3f
+ref table LocalDateTable_eefee7a2-71ab-475d-b8e8-b6b80995c8ff
+ref table RefreshTime
+ref table LocalDateTable_29f6bfb5-16e1-4c39-9c04-974acc9fc52f
+
+ref cultureInfo en-US
+

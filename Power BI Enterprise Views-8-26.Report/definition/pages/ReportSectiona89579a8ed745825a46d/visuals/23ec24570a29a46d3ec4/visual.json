@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "23ec24570a29a46d3ec4",
+  "position": {
+    "x": 26.713532513181018,
+    "y": 1159.9297012302284,
+    "z": 6000,
+    "height": 161.68717047451668,
+    "width": 500.52724077328645,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Scheduled Refresh Warning Indicator"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Scheduled Refresh Warning Indicator",
+              "nativeQueryRef": "Scheduled Refresh Warning Indicator1"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "ReportId"
+                    }
+                  },
+                  "Function": 2
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.ReportId",
+              "nativeQueryRef": "Reports",
+              "displayName": "Reports"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

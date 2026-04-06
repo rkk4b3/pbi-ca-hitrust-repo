@@ -1,0 +1,308 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "4cb782a20d6040080162",
+  "position": {
+    "x": 35.140700068634182,
+    "y": 367.87920384351406,
+    "z": 1000,
+    "height": 463.41798215511324,
+    "width": 1504.4612216884009,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "WorkspaceName"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.WorkspaceName",
+              "nativeQueryRef": "Workspace",
+              "displayName": "Workspace"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "webUrl"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.webUrl",
+              "nativeQueryRef": "webUrl"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "ReportName"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.ReportName",
+              "nativeQueryRef": "Report Name",
+              "displayName": "Report Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Description"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Description",
+              "nativeQueryRef": "Description"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "TotalViews"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.TotalViews",
+              "nativeQueryRef": "Total Views Last ~13 Months",
+              "displayName": "Total Views Last ~13 Months"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Measure_Views_Last7Days"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Measure_Views_Last7Days",
+              "nativeQueryRef": "Views Last 7 Days",
+              "displayName": "Views Last 7 Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Measure_UniqueViewers_Last7Days"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Measure_UniqueViewers_Last7Days",
+              "nativeQueryRef": "Unique Viewers Last 7 Days",
+              "displayName": "Unique Viewers Last 7 Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Measure_Views_Last28Days"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Measure_Views_Last28Days",
+              "nativeQueryRef": "Views Last 28 Days",
+              "displayName": "Views Last 28 Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Measure_Views_Last56Days"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Measure_Views_Last56Days",
+              "nativeQueryRef": "Views Last 56 Days",
+              "displayName": "Views Last 56 Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Measure_UniqueViewers_Last28Days"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Measure_UniqueViewers_Last28Days",
+              "nativeQueryRef": "Unique Viewers Last 28 Days",
+              "displayName": "Unique Viewers Last 28 Days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "createdDateTime"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.createdDateTime",
+              "nativeQueryRef": "Created Date",
+              "displayName": "Created Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "modifiedDateTime"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.modifiedDateTime",
+              "nativeQueryRef": "Last Modified Date",
+              "displayName": "Last Modified Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "CapacityName"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.CapacityName",
+              "nativeQueryRef": "Capacity Name",
+              "displayName": "Capacity Name"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "PowerBIEnterpriseViews"
+                  }
+                },
+                "Property": "Measure_Views_Last7Days"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "336.5129372087542D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "PowerBIEnterpriseViews.Description"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "283.68192159055377D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "PowerBIEnterpriseViews.ReportName"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "urlIcon": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Report Inventory'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

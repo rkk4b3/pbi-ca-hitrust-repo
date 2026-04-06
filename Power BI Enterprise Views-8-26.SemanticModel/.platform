@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Power BI Enterprise Views-8-26"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f490a8ed-9dd8-48b0-90cf-9d881372e797"
+  }
+}

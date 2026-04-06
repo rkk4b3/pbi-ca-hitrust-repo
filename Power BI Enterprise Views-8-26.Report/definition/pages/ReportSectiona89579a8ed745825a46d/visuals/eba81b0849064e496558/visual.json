@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "eba81b0849064e496558",
+  "position": {
+    "x": 586.62671489887907,
+    "y": 1054.8588629444139,
+    "z": 12000,
+    "height": 125.76985413290113,
+    "width": 195.78606158833063,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "ReportName"
+                    }
+                  },
+                  "Function": 2
+                }
+              },
+              "queryRef": "Min(PowerBIEnterpriseViews.ReportName)",
+              "nativeQueryRef": "Reports",
+              "displayName": "Reports"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "PowerBIEnterpriseViews"
+                      }
+                    },
+                    "Property": "ReportName"
+                  }
+                },
+                "Function": 2
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

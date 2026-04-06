@@ -1,0 +1,197 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "a34f05d2b2b8a9865e93",
+  "position": {
+    "x": 35.140700068634182,
+    "y": 1317.7762525737817,
+    "z": 5000,
+    "height": 260.26080988332188,
+    "width": 1504.4612216884009,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "CreationTime"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.CreationTime",
+              "nativeQueryRef": "View Time",
+              "displayName": "View Time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "ReportName"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.ReportName",
+              "nativeQueryRef": "ReportName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "UPN"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.UPN",
+              "nativeQueryRef": "UPN"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "FullName"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.FullName",
+              "nativeQueryRef": "FullName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Viewer - BU"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Viewer - BU",
+              "nativeQueryRef": "Viewer - BU"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Viewer - BU Desc"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Viewer - BU Desc",
+              "nativeQueryRef": "Viewer - BU Desc"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Viewer - Division"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Viewer - Division",
+              "nativeQueryRef": "Viewer - Division"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Viewer - OU"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Viewer - OU",
+              "nativeQueryRef": "Viewer - OU"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PowerBIEnterpriseViews"
+                    }
+                  },
+                  "Property": "Viewer - OU Desc"
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.Viewer - OU Desc",
+              "nativeQueryRef": "Viewer - OU Desc"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "PowerBIEnterpriseViews"
+                  }
+                },
+                "Property": "CreationTime"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Report Viewer Details'"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

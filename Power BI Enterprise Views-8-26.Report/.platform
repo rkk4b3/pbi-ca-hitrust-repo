@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Power BI Enterprise Views-8-26"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e5821243-f2ad-474c-a618-06a66fc9e52d"
+  }
+}

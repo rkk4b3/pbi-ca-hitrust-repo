@@ -1,0 +1,29 @@
+table RefreshTime
+	lineageTag: 24b4b053-9108-44c7-971a-c8f7c030edcf
+
+	column 'Power BI Refresh Time'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 032ab939-e9e6-4d97-a518-b1a1563e74c6
+		summarizeBy: none
+		sourceColumn: Power BI Refresh Time
+
+		variation Variation
+			isDefault
+			relationship: b8ec9485-2d85-4eba-91de-7ea3d09c5e12
+			defaultHierarchy: LocalDateTable_29f6bfb5-16e1-4c39-9c04-974acc9fc52f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RefreshTime = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("tdasql.multihosp.net", "TDAReporting", [Query="select getdate() as 'Power BI Refresh Time'"])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

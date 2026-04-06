@@ -1,0 +1,87 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "e5c98929ac61c22bb515",
+  "position": {
+    "x": 18.073089700996675,
+    "y": 77.6079734219269,
+    "z": 3000,
+    "height": 159.46843853820596,
+    "width": 181.79401993355481,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "ReportId"
+                    }
+                  },
+                  "Function": 2
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.ReportId",
+              "nativeQueryRef": "Reports",
+              "displayName": "Reports"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PowerBIEnterpriseViews"
+                        }
+                      },
+                      "Property": "WorkspaceName"
+                    }
+                  },
+                  "Function": 2
+                }
+              },
+              "queryRef": "PowerBIEnterpriseViews.WorkspaceName",
+              "nativeQueryRef": "Workspaces",
+              "displayName": "Workspaces"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "PowerBIEnterpriseViews"
+                      }
+                    },
+                    "Property": "ReportId"
+                  }
+                },
+                "Function": 2
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

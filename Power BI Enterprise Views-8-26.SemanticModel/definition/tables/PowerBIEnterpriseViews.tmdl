@@ -1,0 +1,334 @@
+table PowerBIEnterpriseViews
+	lineageTag: 40f1a56c-fcec-410a-9f5e-e1a021d15cfa
+
+	measure TotalViews = COUNTA(PowerBIEnterpriseViews[Id])
+		formatString: 0
+		lineageTag: fbe1d1b2-7c2b-442a-b46b-c3c2e62e8e9b
+
+	measure 'Filtered Rank' = RANKX(ALLSELECTED(PowerBIEnterpriseViews[ReportName],PowerBIEnterpriseViews[CapacityName],PowerBIEnterpriseViews[WorkspaceName]),[TotalViews],,DESC,Dense)
+		formatString: 0
+		lineageTag: 8c6a4698-1fe2-4af7-ab0f-c79bc8477d1d
+
+	measure 'Overall Rank' = ```
+			
+			     RANKX(ALL(PowerBIEnterpriseViews[ReportName],PowerBIEnterpriseViews[WorkspaceName],PowerBIEnterpriseViews[CapacityName]),[TotalViews],,DESC,Dense)
+			
+			```
+		formatString: 0
+		lineageTag: 5c6bd6ce-82ba-4447-a74f-e7893d8c560d
+
+	measure Measure_Views_Last7Days = CALCULATE(COUNTROWS(PowerBIEnterpriseViews),DATEDIFF(PowerBIEnterpriseViews[CreationTime],TODAY(),DAY) <= 7)
+		formatString: 0
+		lineageTag: 363bf448-7eda-4c27-8bcb-37aed42b807a
+
+	measure datedifflatest = DATEDIFF(TODAY(),max(PowerBIEnterpriseViews[CreationTime]),DAY)
+		formatString: 0
+		lineageTag: 8faf1cbf-a81a-46ef-88dc-10a4a0712d7b
+
+	measure DateDiff = DATEDIFF(SELECTEDVALUE(PowerBIEnterpriseViews[CreationTime]),TODAY(),DAY)
+		formatString: 0
+		lineageTag: 11448113-c5ca-4391-8e43-1ab52ed29a4e
+
+	measure Measure_Views_Last28Days = CALCULATE(COUNTROWS(PowerBIEnterpriseViews),DATEDIFF(PowerBIEnterpriseViews[CreationTime],TODAY(),DAY) <= 28)
+		formatString: 0
+		lineageTag: f258ddaa-d9f3-480e-9342-cb750a1f889f
+
+	measure Measure_Views_Last56Days = CALCULATE(COUNTROWS(PowerBIEnterpriseViews),DATEDIFF(PowerBIEnterpriseViews[CreationTime],TODAY(),DAY) <= 56)
+		formatString: 0
+		lineageTag: 40d827d2-76c5-49a3-8433-ad50594b2676
+
+	measure Measure_Views_Last13Months = CALCULATE(COUNTROWS(PowerBIEnterpriseViews),DATEDIFF(PowerBIEnterpriseViews[CreationTime],TODAY(),MONTH) <= 13)
+		formatString: 0
+		lineageTag: fc777b67-34b8-48fc-bc6e-d1163f8a6e54
+
+	measure Measure_UniqueViewers_Last28Days = CALCULATE(DISTINCTCOUNT(PowerBIEnterpriseViews[UserId]),DATEDIFF(PowerBIEnterpriseViews[CreationTime],TODAY(),DAY) <= 28)
+		formatString: 0
+		lineageTag: 7e516e94-a9a7-40a9-ace2-2c848e9abdf8
+
+	measure Measure_UniqueViewers_Last7Days = CALCULATE(DISTINCTCOUNT(PowerBIEnterpriseViews[UserId]),DATEDIFF(PowerBIEnterpriseViews[CreationTime],TODAY(),DAY) <= 7)
+		formatString: 0
+		lineageTag: 401edf83-baa4-425c-9b2f-52a96ab0859a
+
+	measure Measure_UniqueViewers_Last56Days = CALCULATE(DISTINCTCOUNT(PowerBIEnterpriseViews[UserId]),DATEDIFF(PowerBIEnterpriseViews[CreationTime],TODAY(),DAY) <= 56)
+		formatString: 0
+		lineageTag: 6e88912d-b9bb-4563-a926-d6a960a505cc
+
+	measure 'reports with no views recently' = coalesce(CALCULATE(DISTINCTCOUNT(PowerBIEnterpriseViews[ReportId]),PowerBIEnterpriseViews[Days Since Last View] > 7),0)
+		formatString: 0
+		lineageTag: e9ca4fd0-0a29-4681-aee0-7c3cee58604c
+
+	column Id
+		dataType: string
+		lineageTag: 393750d7-c82a-4d2d-ad07-19240a19f496
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreationTime
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 12969232-5e41-4fd8-a204-dcd667824fdf
+		summarizeBy: none
+		sourceColumn: CreationTime
+
+		variation Variation
+			isDefault
+			relationship: 14f04278-d35f-4758-8452-5b6c8c865441
+			defaultHierarchy: LocalDateTable_d03abed4-a6dc-47c7-b4b6-c67b21e9469b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserId
+		dataType: string
+		lineageTag: 03f9eb6f-b75a-42b1-b63c-54ab675bc8a8
+		summarizeBy: none
+		sourceColumn: UserId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportId
+		dataType: string
+		lineageTag: 6cebad3d-1622-4121-b959-e8d633eb9733
+		summarizeBy: none
+		sourceColumn: ReportId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportName
+		dataType: string
+		lineageTag: 72aba77a-a394-4381-b05c-636d5a0991d9
+		summarizeBy: none
+		sourceColumn: ReportName
+
+		annotation SummarizationSetBy = Automatic
+
+	column WorkspaceID
+		dataType: string
+		lineageTag: a96a5f4b-02d1-49ec-bf88-f59ffbfa45c4
+		summarizeBy: none
+		sourceColumn: WorkspaceID
+
+		annotation SummarizationSetBy = Automatic
+
+	column WorkspaceName
+		dataType: string
+		lineageTag: 8a8cd92e-b0a9-41e3-b77c-b48c2d6bd194
+		summarizeBy: none
+		sourceColumn: WorkspaceName
+
+		annotation SummarizationSetBy = Automatic
+
+	column CapacityID
+		dataType: string
+		lineageTag: 16189c3a-9e43-4419-8f2a-057fa4df6080
+		summarizeBy: none
+		sourceColumn: CapacityID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CapacityName
+		dataType: string
+		lineageTag: f47618a2-11d1-4a1a-83b9-b68cf787fdf7
+		summarizeBy: none
+		sourceColumn: CapacityName
+
+		annotation SummarizationSetBy = Automatic
+
+	column SQLCalcInLast7Days
+		dataType: int64
+		formatString: 0
+		lineageTag: 4550bfc4-c88f-46bf-ad9d-4b7319c72c81
+		summarizeBy: sum
+		sourceColumn: SQLCalcInLast7Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportType
+		dataType: string
+		lineageTag: 1a7bc0b7-7278-4be1-a111-3d38a97b81ba
+		summarizeBy: none
+		sourceColumn: ReportType
+
+		annotation SummarizationSetBy = Automatic
+
+	column DatasetID
+		dataType: string
+		lineageTag: ff7436c2-0585-4c9a-827e-0ced5b65dd8b
+		summarizeBy: none
+		sourceColumn: DatasetID
+
+		annotation SummarizationSetBy = Automatic
+
+	column createdBy
+		dataType: string
+		lineageTag: 1edb5ef4-19c3-4799-9a23-b129c856c367
+		summarizeBy: none
+		sourceColumn: createdBy
+
+		annotation SummarizationSetBy = Automatic
+
+	column modifiedBy
+		dataType: string
+		lineageTag: 280efe8b-352c-43ff-90a0-e9867fa6cc9e
+		summarizeBy: none
+		sourceColumn: modifiedBy
+
+		annotation SummarizationSetBy = Automatic
+
+	column createdDateTime
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 75db2bf1-381f-4bf0-8ce5-9ad1b1de3f6a
+		summarizeBy: none
+		sourceColumn: createdDateTime
+
+		variation Variation
+			isDefault
+			relationship: b35db219-30f5-433b-8633-e7246c2dfba8
+			defaultHierarchy: LocalDateTable_9187b9ab-5d4f-451e-90c6-35359244fc3f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column modifiedDateTime
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d125bc63-709f-4022-abb2-2cd87d1a8e6e
+		summarizeBy: none
+		sourceColumn: modifiedDateTime
+
+		variation Variation
+			isDefault
+			relationship: 553e7539-1859-4161-a396-0af886c0c029
+			defaultHierarchy: LocalDateTable_eefee7a2-71ab-475d-b8e8-b6b80995c8ff.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Days Since Last View'
+		dataType: int64
+		formatString: 0
+		lineageTag: 89003025-8acf-4e86-892a-0a4e33528b25
+		summarizeBy: sum
+		sourceColumn: Days Since Last View
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Scheduled Refresh Warning Indicator'
+		dataType: string
+		lineageTag: 9729f8f2-dbf1-4bb1-a1f6-226ee1bab00c
+		summarizeBy: none
+		sourceColumn: Scheduled Refresh Warning Indicator
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'App Tag Indicator'
+		dataType: string
+		lineageTag: e683c61f-cb75-4a0e-ac58-47b545bafd56
+		summarizeBy: none
+		sourceColumn: App Tag Indicator
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: ab0e0973-59f7-4c1d-94c6-7d8143fa0a38
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column TDAReportIndicator
+		dataType: int64
+		formatString: 0
+		lineageTag: 82d819f6-2434-4349-aa8c-b534fd2e399f
+		summarizeBy: none
+		sourceColumn: TDAReportIndicator
+
+		annotation SummarizationSetBy = User
+
+	column FullName
+		dataType: string
+		lineageTag: 0254bafb-dfb4-46ec-8eae-384592d33346
+		summarizeBy: none
+		sourceColumn: FullName
+
+		annotation SummarizationSetBy = Automatic
+
+	column UPN
+		dataType: string
+		lineageTag: bcaf2737-de1c-4799-8c54-ca4a5dfb5f27
+		summarizeBy: none
+		sourceColumn: UPN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Viewer - Division'
+		dataType: string
+		lineageTag: 68287c92-7d77-451e-b82e-610c64dde93a
+		summarizeBy: none
+		sourceColumn: Viewer - Division
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Viewer - Region'
+		dataType: string
+		lineageTag: 4233d857-1c25-4549-8f72-884363553781
+		summarizeBy: none
+		sourceColumn: Viewer - Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Viewer - BU'
+		dataType: string
+		lineageTag: f99a38aa-d5d1-4c2f-8dee-30b071d33e51
+		summarizeBy: none
+		sourceColumn: Viewer - BU
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Viewer - BU Desc'
+		dataType: string
+		lineageTag: 9716b8fd-8e63-49e6-93a1-75a59d127105
+		summarizeBy: none
+		sourceColumn: Viewer - BU Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Viewer - OU'
+		dataType: string
+		lineageTag: d80a1336-cfea-4f28-be5b-22729be696d8
+		summarizeBy: none
+		sourceColumn: Viewer - OU
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Viewer - OU Desc'
+		dataType: string
+		lineageTag: 62ac2969-a0f1-4ac9-969c-f68061ec8900
+		summarizeBy: none
+		sourceColumn: Viewer - OU Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column webUrl
+		dataType: string
+		lineageTag: 9a5b0a82-fb73-4b37-a4f4-4b8de05c4ae3
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: webUrl
+
+		annotation SummarizationSetBy = Automatic
+
+	partition PowerBIEnterpriseViews-3951dc00-d3c1-4e85-8afb-b0dc9f8fc9c0 = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("adcvsqlidmms001.multihosp.net", "OPCReporting", [Query="With reportstats as (#(lf)#(lf)SELECT r.ReportID#(lf)#(tab)  ,r.ReportName#(lf)#(tab)  ,case when r.ReportName like '\[App\]%' ESCAPE '\' then 'App tag'#(lf)#(tab)#(tab)else 'No App tag'#(lf)#(tab)#(tab)end as 'App Tag Indicator'#(lf)#(tab)  ,drt.DatasetID#(lf)#(tab)  ,l.LatestView#(lf)#(tab)  ,coalesce(DATEDIFF(day,l.latestview,cast(getdate() as date)),-1) as 'Days Since Last View'#(lf)#(tab)   ,case#(lf)#(tab)#(tab)when drt.DatasetID is null then 'No Scheduled Refresh'#(lf)#(tab)#(tab)when drt.DatasetID is not null and (coalesce(datediff(day,l.LatestView,cast(getdate() as date)),-1) = -1 or coalesce(datediff(day,l.LatestView,cast(getdate() as date)),-1) > 45) then 'Approaching Automatic Refresh Disable Date'#(lf)#(tab)#(tab)else 'Less than 45 days ago'#(lf)#(tab)#(tab)end as 'Scheduled Refresh Warning Indicator'#(lf)#(tab)#(tab),case#(lf)#(tab)#(tab)when  r.createdBy in (#(lf)  'dsh7ef@multihosp.net'#(lf)  ,'JMK5F8@multihosp.net'#(lf)  ,'JMAFA9@multihosp.net'#(lf)  ,'FRADF5@multihosp.net'#(lf)  )#(lf)  or r.modifiedBy in #(lf)  (#(lf)  'dsh7ef@multihosp.net'#(lf)  ,'JMK5F8@multihosp.net'#(lf)  ,'JMAFA9@multihosp.net'#(lf)  ,'FRADF5@multihosp.net'#(lf)  ) then 1 #(lf)  else 0#(lf)  end as TDAReportIndicator#(lf)FROM OPCReporting.PowerBIPermissions.STG_AllReports r#(lf)left join [OPCReporting].[PowerBIPermissions].[DatasetRefreshTimes] drt on r.DatasetID = drt.DatasetID and drt.[Enabled] = 1#(lf)left join [OPCReporting].[PowerBIPermissions].[STG_AllDatasets] ds on ds.DatasetID = r.DatasetID#(lf)left join (SELECT ReportId#(lf)#(tab),max(creationtime) as LatestView#(lf)  FROM [OPCReporting].[dbo].[PowerBI_HistoricalReportViews]#(lf)  group by ReportId) l on l.ReportId = r.ReportID#(lf)  )#(lf)#(lf)#(lf),edir as (#(lf)select #(tab)FullName#(lf)#(tab)#(tab)#(tab)#(tab)#(tab),FHADEMAILUPN as UPN#(lf)#(tab)#(tab)#(tab)#(tab)#(tab),hr.Division_Description as 'Viewer - Division'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab),hr.Region_Description as 'Viewer - Region'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab),hr.Business_Unit as 'Viewer - BU'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab),hr.Business_Unit_Description as 'Viewer - BU Desc'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab),hr.OU as 'Viewer - OU'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab),hr.OU_Description as 'Viewer - OU Desc'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)--,case#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)--#(tab)when FHO365LICENSEALL like '%e5%' then 'Pro User'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)--#(tab)else 'Free User'#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)--#(tab)end as 'User Current PowerBI Type'#(lf)#(tab)#(tab)#(tab)#(tab)from directories.dbo.vw_edir  e  WITH (NOLOCK)#(lf)#(tab)#(tab)#(tab)#(tab)left join [PeopleSoft].[dbo].[vw_PeopleSoftHRLocations]  hr  WITH (NOLOCK) on hr.department = e.costcenter #(lf)#(tab)#(tab)#(tab)#(tab)where CHARINDEX('@',fhademailupn) > 0)#(lf)#(lf)SELECT [Id]#(lf)      ,[CreationTime]#(lf),case#(lf) when creationtime >= dateadd(d,-7,cast(getdate() as date)) then 1 else 0 end as 'SQLCalcInLast7Days'#(lf)      ,[UserId]#(lf)      ,hrv.[ReportId]#(lf)      ,hrv.[ReportName]#(lf)#(tab)  ,edir.*#(lf)#(lf),hrv.WorkspaceID#(lf),WorkspaceName#(lf)#(lf),CapacityID#(lf),CapacityName#(lf)  ,r.[ReportType]#(lf)      ,r.[DatasetID]#(lf)  ,r.[createdBy]#(lf)      ,r.[modifiedBy]#(lf)      ,r.[createdDateTime]#(lf)      ,r.[modifiedDateTime]#(lf)#(tab)  ,r.[Description]#(lf)#(tab)  ,r.webUrl#(lf)#(tab)  ,rs.[App Tag Indicator]#(lf)#(tab)  ,rs.[Days Since Last View]#(lf)#(tab)  ,rs.TDAReportIndicator#(lf)#(tab)  ,rs.[Scheduled Refresh Warning Indicator]#(lf)  FROM [OPCReporting].[dbo].[PowerBI_HistoricalReportViews] hrv#(lf)  left join edir on left(edir.upn,CHARINDEX('@',edir.upn)-1) = case#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)when CHARINDEX('@',hrv.UserId) = 0 then UserId#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)else left(hrv.UserId,CHARINDEX('@',hrv.UserId)-1)#(lf)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)#(tab)end#(lf)inner join [OPCReporting].[PowerBIPermissions].[STG_AllReports] r on r.ReportID = hrv.ReportId#(lf)left join reportstats rs on rs.ReportID = hrv.ReportId"]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"CreationTime", type datetime}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

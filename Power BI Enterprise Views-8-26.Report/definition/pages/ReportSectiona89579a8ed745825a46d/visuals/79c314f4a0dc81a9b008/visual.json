@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "79c314f4a0dc81a9b008",
+  "position": {
+    "x": 361.335676625659,
+    "y": 441.47627416520208,
+    "z": 16000,
+    "height": 40.77328646748682,
+    "width": 1064.3233743409489,
+    "tabOrder": 16000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Filtering the ranking visual by clicking this is currently not working, so the interaction between the two is off in that direction."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

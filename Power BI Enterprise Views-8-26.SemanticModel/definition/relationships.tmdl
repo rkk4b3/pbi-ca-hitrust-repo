@@ -1,0 +1,20 @@
+relationship 14f04278-d35f-4758-8452-5b6c8c865441
+	joinOnDateBehavior: datePartOnly
+	fromColumn: PowerBIEnterpriseViews.CreationTime
+	toColumn: LocalDateTable_d03abed4-a6dc-47c7-b4b6-c67b21e9469b.Date
+
+relationship b35db219-30f5-433b-8633-e7246c2dfba8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: PowerBIEnterpriseViews.createdDateTime
+	toColumn: LocalDateTable_9187b9ab-5d4f-451e-90c6-35359244fc3f.Date
+
+relationship 553e7539-1859-4161-a396-0af886c0c029
+	joinOnDateBehavior: datePartOnly
+	fromColumn: PowerBIEnterpriseViews.modifiedDateTime
+	toColumn: LocalDateTable_eefee7a2-71ab-475d-b8e8-b6b80995c8ff.Date
+
+relationship b8ec9485-2d85-4eba-91de-7ea3d09c5e12
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RefreshTime.'Power BI Refresh Time'
+	toColumn: LocalDateTable_29f6bfb5-16e1-4c39-9c04-974acc9fc52f.Date
+

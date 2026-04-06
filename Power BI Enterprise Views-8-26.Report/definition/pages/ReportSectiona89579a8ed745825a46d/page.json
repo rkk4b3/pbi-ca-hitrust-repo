@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSectiona89579a8ed745825a46d",
+  "displayName": "Summary Stats",
+  "displayOption": "FitToWidth",
+  "height": 1600,
+  "width": 1600,
+  "filterConfig": {
+    "filterSortOrder": "Custom"
+  },
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "''"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "Literal": {
+                    "Value": "''"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "53D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "083de2b8a3b252170ee4",
+      "target": "11c5a19dd3f97d94017d",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11c5a19dd3f97d94017d",
+      "target": "083de2b8a3b252170ee4",
+      "type": "NoFilter"
+    }
+  ]
+}

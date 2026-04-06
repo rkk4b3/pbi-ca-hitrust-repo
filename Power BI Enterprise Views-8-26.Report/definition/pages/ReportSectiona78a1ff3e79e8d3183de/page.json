@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSectiona78a1ff3e79e8d3183de",
+  "displayName": "Refresh Indicator Drillthrough",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filtercdf178fd373477f56224",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Current Power BI Reports"
+              }
+            },
+            "Property": "Scheduled Refresh Warning Indicator"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter15827c67a18978dc5b59",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "PowerBIEnterpriseViews"
+              }
+            },
+            "Property": "WorkspaceName"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter50667f1358e6b2b00c02",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "PowerBIEnterpriseViews"
+              }
+            },
+            "Property": "ReportName"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "Pod",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "Param_Filtercdf178fd373477f56224",
+        "boundFilter": "Filtercdf178fd373477f56224",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Current Power BI Reports"
+              }
+            },
+            "Property": "Scheduled Refresh Warning Indicator"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter15827c67a18978dc5b59",
+        "boundFilter": "Filter15827c67a18978dc5b59",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "PowerBIEnterpriseViews"
+              }
+            },
+            "Property": "WorkspaceName"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter50667f1358e6b2b00c02",
+        "boundFilter": "Filter50667f1358e6b2b00c02",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "PowerBIEnterpriseViews"
+              }
+            },
+            "Property": "ReportName"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode"
+}
